@@ -1,0 +1,8 @@
+Müþteri No;Ad Soyad;E-posta;Telefon;Þehir;Son Sipariþ;Tutar;Not;
+1001;  Ayþe   Yýlmaz ;AYSE.YILMAZ@Example.com;0532 123 45 67;Ýstanbul;05.03.2024;1.250,50;;
+1002;Mehmet Çelik;mehmet@ornek.com.tr;(533) 222-3344;Ankara;17/11/2023;980,00;NULL;
+1003;Zeynep Kaya;zeynep@ornek.com.tr;+90 542 555 66 77;Ýzmir;2024-01-09;12.400,75;VIP müþteri;
+1001;Ayþe Yýlmaz;ayse.yilmaz@example.com;0532 1234567;Ýstanbul;05.03.2024;1250,50;;
+;;;;;;;;
+1004;Can Öztürk;N/A;0216 444 55 66;Kocaeli;31.02.2024;-;Tarih hatalý;
+1005;Elif Þahin;elif@ornek.com.tr;5051112233;Bursa;1.12.2024;75,9;;fazla alan
